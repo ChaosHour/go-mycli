@@ -1,5 +1,5 @@
 module mcp-server
 
-go 1.24.0
+go 1.25
 
 require github.com/gorilla/mux v1.8.0
